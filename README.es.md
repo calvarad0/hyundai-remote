@@ -66,6 +66,10 @@ Si prefieres tener las herramientas dentro del proyecto, ponlas en `.toolchain/j
 - **Conexión:** la app se conecta solo mientras está visible, porque el TV reemplaza su teclado en pantalla mientras hay un teléfono conectado. Si la conexión se corta, se reconecta sola.
 - **Seguridad:** el código de emparejamiento comprueba el certificado del TV. A partir de ahí, la app solo acepta ese certificado.
 
+## Licencia
+
+[MIT](LICENSE). La app también incluye [software de terceros](THIRD_PARTY.md).
+
 ## Fuentes
 
 - **Protocolo:** [descripción de Libremote](https://github.com/sonalder-darlene/libremote-android-tv/blob/main/PROTOCOL.md) y [androidtvremote2](https://github.com/tronikos/androidtvremote2).

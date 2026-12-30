@@ -6,3 +6,4 @@ local.properties
 .idea/
 *.apk
 *.p12
+.signing/

@@ -66,6 +66,10 @@ To keep the tools inside the project instead, put them in `.toolchain/jdk` and `
 - **Connection:** the app connects only while it is visible, because the TV replaces its own on-screen keyboard while a phone is connected. If the connection drops, it reconnects by itself.
 - **Security:** the pairing code proves the TV's certificate. The app then accepts only that certificate.
 
+## License
+
+[MIT](LICENSE). The app also includes [third-party software](THIRD_PARTY.md).
+
 ## Sources
 
 - **Protocol:** [Libremote's description](https://github.com/sonalder-darlene/libremote-android-tv/blob/main/PROTOCOL.md) and [androidtvremote2](https://github.com/tronikos/androidtvremote2).
