@@ -15,9 +15,11 @@ The app is in English and Spanish, and needs Android 8.0 or later.
 
 A `SW5_HYUNDAI` TV and a Redmi Note 14 Pro. Over Wi-Fi it uses the standard Android TV remote protocol, so other Android TV and Google TV models may work too. The infrared codes are for TVs made by Skyworth.
 
-## Use it
+## Install
 
-There is no ready-made download: [build the app](#build) and install it first.
+Download the APK from the [latest release](https://github.com/calvarad0/hyundai-remote/releases/latest) on the phone and open it. Android asks for permission to install apps from outside the Play Store. You can also [build it yourself](#build).
+
+## Use it
 
 1. Turn the TV on and connect the phone to the same network.
 2. Open the app and choose the TV. If it is not listed, type its IP address.
