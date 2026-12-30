@@ -1,0 +1,62 @@
+<resources>
+    <string name="app_name">Hyundai Remote</string>
+
+    <string name="setup_title">Choose your TV</string>
+    <string name="setup_searching">Looking for TVs on this Wi-Fi network. The TV must be on.</string>
+    <string name="setup_address">TV IP address, if not listed</string>
+    <string name="setup_connect">Connect</string>
+    <string name="setup_infrared">Use infrared instead</string>
+    <string name="setup_failed">Could not pair with %1$s. Check that it is on and on this Wi-Fi network, then try again.</string>
+
+    <string name="pairing_title">Pair with %1$s</string>
+    <string name="pairing_connecting">Asking the TV for a code…</string>
+    <string name="pairing_code">Code shown on the TV</string>
+    <string name="pairing_wrong">That is not the code on the TV. Check it and try again.</string>
+    <string name="pairing_confirm">Pair</string>
+    <string name="cancel">Cancel</string>
+
+    <string name="status_connecting">Connecting…</string>
+    <string name="status_on">Connected</string>
+    <string name="status_off">Connected, screen off</string>
+    <string name="status_lost">No connection to the TV</string>
+    <string name="status_unpaired">The TV no longer recognises this phone</string>
+    <string name="status_infrared">Point the phone at the TV</string>
+    <string name="reconnect">Reconnect</string>
+    <string name="pair_again">Pair again</string>
+    <string name="change_tv">Change TV</string>
+
+    <string name="mode_infrared">Infrared</string>
+    <string name="key_power">Power</string>
+    <string name="key_up">Up</string>
+    <string name="key_down">Down</string>
+    <string name="key_left">Left</string>
+    <string name="key_right">Right</string>
+    <string name="key_ok">OK</string>
+    <string name="key_back">Back</string>
+    <string name="key_home">Home</string>
+    <string name="key_mute">Mute</string>
+    <string name="key_volume_up">Volume up</string>
+    <string name="key_volume_down">Volume down</string>
+    <string name="volume">Volume</string>
+    <string name="volume_level">Volume %1$d</string>
+    <string name="volume_muted">Muted</string>
+
+    <string name="keyboard">Type on the TV</string>
+    <string name="keyboard_no_field">Before sending, select a text box on the TV.</string>
+    <string name="keyboard_text">Text</string>
+    <string name="keyboard_send">Send</string>
+    <string name="tab_remote">Remote</string>
+    <string name="apps">Apps</string>
+    <string name="app_failed">The TV could not open that app.</string>
+    <string name="key_voice">Voice search</string>
+    <string name="status_listening">Listening…</string>
+    <string name="voice_denied">Allow the microphone to use voice search.</string>
+    <string name="voice_failed">Could not start voice search.</string>
+    <string name="edit">Edit</string>
+    <string name="done">Done</string>
+    <string name="app_remove">Remove</string>
+    <string name="app_name_field">Name</string>
+    <string name="app_link_field">Link</string>
+    <string name="app_link_help">For example plex:// or a web address.</string>
+    <string name="app_add">Add</string>
+</resources>

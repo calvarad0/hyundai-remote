@@ -1,0 +1,62 @@
+<resources>
+    <string name="app_name">Control Hyundai</string>
+
+    <string name="setup_title">Elige tu TV</string>
+    <string name="setup_searching">Buscando televisores en esta red Wi-Fi. El TV debe estar encendido.</string>
+    <string name="setup_address">IP del TV, si no aparece</string>
+    <string name="setup_connect">Conectar</string>
+    <string name="setup_infrared">Usar infrarrojo</string>
+    <string name="setup_failed">No se pudo emparejar con %1$s. Comprueba que esté encendido y en esta red Wi-Fi, e inténtalo de nuevo.</string>
+
+    <string name="pairing_title">Emparejar con %1$s</string>
+    <string name="pairing_connecting">Pidiendo un código al TV…</string>
+    <string name="pairing_code">Código que muestra el TV</string>
+    <string name="pairing_wrong">Ese no es el código del TV. Revísalo e inténtalo de nuevo.</string>
+    <string name="pairing_confirm">Emparejar</string>
+    <string name="cancel">Cancelar</string>
+
+    <string name="status_connecting">Conectando…</string>
+    <string name="status_on">Conectado</string>
+    <string name="status_off">Conectado, pantalla apagada</string>
+    <string name="status_lost">Sin conexión con el TV</string>
+    <string name="status_unpaired">El TV ya no reconoce este teléfono</string>
+    <string name="status_infrared">Apunta el teléfono al TV</string>
+    <string name="reconnect">Reconectar</string>
+    <string name="pair_again">Emparejar de nuevo</string>
+    <string name="change_tv">Cambiar TV</string>
+
+    <string name="mode_infrared">Infrarrojo</string>
+    <string name="key_power">Encendido</string>
+    <string name="key_up">Arriba</string>
+    <string name="key_down">Abajo</string>
+    <string name="key_left">Izquierda</string>
+    <string name="key_right">Derecha</string>
+    <string name="key_ok">OK</string>
+    <string name="key_back">Atrás</string>
+    <string name="key_home">Inicio</string>
+    <string name="key_mute">Silenciar</string>
+    <string name="key_volume_up">Subir volumen</string>
+    <string name="key_volume_down">Bajar volumen</string>
+    <string name="volume">Volumen</string>
+    <string name="volume_level">Volumen %1$d</string>
+    <string name="volume_muted">Silenciado</string>
+
+    <string name="keyboard">Escribir en el TV</string>
+    <string name="keyboard_no_field">Antes de enviar, selecciona un cuadro de texto en el TV.</string>
+    <string name="keyboard_text">Texto</string>
+    <string name="keyboard_send">Enviar</string>
+    <string name="tab_remote">Control</string>
+    <string name="apps">Aplicaciones</string>
+    <string name="app_failed">El TV no pudo abrir esa aplicación.</string>
+    <string name="key_voice">Búsqueda por voz</string>
+    <string name="status_listening">Escuchando…</string>
+    <string name="voice_denied">Permite el micrófono para usar la búsqueda por voz.</string>
+    <string name="voice_failed">No se pudo iniciar la búsqueda por voz.</string>
+    <string name="edit">Editar</string>
+    <string name="done">Listo</string>
+    <string name="app_remove">Quitar</string>
+    <string name="app_name_field">Nombre</string>
+    <string name="app_link_field">Enlace</string>
+    <string name="app_link_help">Por ejemplo, plex:// o una dirección web.</string>
+    <string name="app_add">Añadir</string>
+</resources>
